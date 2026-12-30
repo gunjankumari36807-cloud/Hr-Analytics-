@@ -144,9 +144,11 @@ The project demonstrates:
 
 Add screenshots of the final Power BI dashboard here after the dashboard
 is polished.
-![Power BI Dashboard](./images/powerbi-dashboard.png)
+<img width="766" height="385" alt="excel-dashboard" src="https://github.com/user-attachments/assets/02182a21-f79b-4b03-a471-485d98621d87" />
 
-![Excel Dashboard](./images/excel-dashboard.png)
+
+<img width="919" height="510" alt="powerbi-dashboard" src="https://github.com/user-attachments/assets/eb85af15-8a0c-4801-a1d2-3e8733a9f99f" />
+
 
 
 
